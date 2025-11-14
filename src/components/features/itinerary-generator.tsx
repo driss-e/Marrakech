@@ -4,7 +4,7 @@ import { zodResolver } from '@hookform/resolvers/zod';
 import { useForm } from 'react-hook-form';
 import { z } from 'zod';
 import { useTransition, useState } from 'react';
-import { Sparkles, Loader2, Wand2 } from 'lucide-radix';
+import { Sparkles, Loader2, Wand2 } from 'lucide-react';
 import { generateMoroccoItinerary } from '@/ai/flows/generate-morocco-itinerary';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/components/ui/card';
