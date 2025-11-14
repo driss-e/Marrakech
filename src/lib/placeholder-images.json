@@ -1,3 +1,130 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-main",
+      "description": "A stunning, wide-angle shot of a Moroccan courtyard with intricate tilework and a central fountain, bathed in warm sunlight.",
+      "imageUrl": "https://images.unsplash.com/photo-1759250451654-72ab594ba2c9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxtb3JvY2NhbiUyMGNvdXJ0eWFyZHxlbnwwfHx8fDE3NjMxNjE1ODh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "moroccan courtyard"
+    },
+    {
+      "id": "destination-marrakech",
+      "description": "The bustling Jemaa el-Fna square in Marrakech at dusk, with food stalls and crowds.",
+      "imageUrl": "https://images.unsplash.com/photo-1756753469002-e5a9c0467252?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bWFycmFrZWNoJTIwc3F1YXJlfGVufDB8fHx8MTc2MzE2MTU4OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "marrakech square"
+    },
+    {
+      "id": "destination-fes",
+      "description": "The colorful Chouara Tannery in Fes, with workers treating leather in large vats.",
+      "imageUrl": "https://images.unsplash.com/photo-1655376406950-a3a992135037?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxmZXMlMjB0YW5uZXJ5fGVufDB8fHx8MTc2MzE2MTU4OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fes tannery"
+    },
+    {
+      "id": "destination-chefchaouen",
+      "description": "A picturesque blue street in Chefchaouen, with vibrant flower pots.",
+      "imageUrl": "https://images.unsplash.com/photo-1511883040705-6011fad9edfc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxibHVlJTIwY2l0eXxlbnwwfHx8fDE3NjMwNTU4MTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "blue city"
+    },
+    {
+      "id": "destination-sahara",
+      "description": "A caravan of camels walking across the sand dunes of the Sahara Desert at sunset.",
+      "imageUrl": "https://images.unsplash.com/photo-1641726884363-25ec661edc4a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxkZXNlcnQlMjBjYW1lbHN8ZW58MHx8fHwxNzYzMTYxNTg4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "desert camels"
+    },
+    {
+      "id": "destination-essaouira",
+      "description": "The historic ramparts of Essaouira with old cannons pointing towards the Atlantic Ocean.",
+      "imageUrl": "https://images.unsplash.com/photo-1702797949826-b507f5795424?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxjb2FzdGFsJTIwcmFtcGFydHN8ZW58MHx8fHwxNzYzMTYxNTg5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "coastal ramparts"
+    },
+    {
+      "id": "destination-ait-benhaddou",
+      "description": "The fortified ksar of Ait Benhaddou, a UNESCO world heritage site, under a clear blue sky.",
+      "imageUrl": "https://images.unsplash.com/photo-1670508832872-1abc898872e1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxhbmNpZW50JTIwa2FzYmFofGVufDB8fHx8MTc2MzE2MTU4OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "ancient kasbah"
+    },
+    {
+      "id": "accommodation-riad-yasmine",
+      "description": "The iconic green-tiled pool of Riad Yasmine in Marrakech.",
+      "imageUrl": "https://images.unsplash.com/photo-1708804654353-7ef66cba7776?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxyaWFkJTIwcG9vbHxlbnwwfHx8fDE3NjMxNjE1ODh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "riad pool"
+    },
+    {
+      "id": "accommodation-la-mamounia",
+      "description": "The luxurious gardens and architecture of La Mamounia hotel in Marrakech.",
+      "imageUrl": "https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxsdXh1cnklMjBob3RlbHxlbnwwfHx8fDE3NjMxMDQxNDh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "luxury hotel"
+    },
+    {
+      "id": "accommodation-riad-fes",
+      "description": "An ornate courtyard in Riad Fes with detailed zellij tilework and columns.",
+      "imageUrl": "https://images.unsplash.com/photo-1760681556332-c7b60e649332?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxvcm5hdGUlMjByaWFkfGVufDB8fHx8MTc2MzE2MTU4OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "ornate riad"
+    },
+    {
+      "id": "accommodation-lina-ryad",
+      "description": "A stylish suite in Lina Ryad & Spa with blue and white decor.",
+      "imageUrl": "https://images.unsplash.com/photo-1563418536437-ab3af605e51f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxob3RlbCUyMHN1aXRlfGVufDB8fHx8MTc2MzA5NzA3OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hotel suite"
+    },
+    {
+      "id": "accommodation-sahara-camp",
+      "description": "A luxury tent in a Sahara desert camp at night, under the stars.",
+      "imageUrl": "https://images.unsplash.com/photo-1667143296510-6b35a8a356d9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxkZXNlcnQlMjBjYW1wfGVufDB8fHx8MTc2MzE2MTU4OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "desert camp"
+    },
+    {
+      "id": "accommodation-heure-bleue",
+      "description": "The rooftop pool of Heure Bleue Palais in Essaouira, overlooking the city.",
+      "imageUrl": "https://images.unsplash.com/photo-1578058997959-66ffdee9f807?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxyb29mdG9wJTIwcG9vbHxlbnwwfHx8fDE3NjMxMzAzMDl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "rooftop pool"
+    },
+    {
+      "id": "activity-balloon-marrakech",
+      "description": "Hot air balloons flying over the Moroccan landscape at sunrise.",
+      "imageUrl": "https://images.unsplash.com/photo-1507608616759-54f48f0af0ee?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxob3QlMjBhaXIlMjBiYWxsb29ufGVufDB8fHx8MTc2MzA1MDQ5N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hot air balloon"
+    },
+    {
+      "id": "activity-fes-tannery",
+      "description": "A close-up of the ancient stone vats of the Fes tanneries.",
+      "imageUrl": "https://images.unsplash.com/photo-1701793401609-e8f36f83ac02?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxsZWF0aGVyJTIwZHllaW5nfGVufDB8fHx8MTc2MzE2MTU4OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "leather dyeing"
+    },
+    {
+      "id": "activity-camel-trek",
+      "description": "A person leading a camel through the Sahara desert dunes.",
+      "imageUrl": "https://images.unsplash.com/photo-1535190971825-f335138358c8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxjYW1lbCUyMHJpZGV8ZW58MHx8fHwxNzYzMTYxNTg4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "camel ride"
+    },
+    {
+      "id": "activity-cooking-class",
+      "description": "A colorful display of Moroccan spices and a tagine pot.",
+      "imageUrl": "https://images.unsplash.com/photo-1596750320291-a082a23dcc19?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bW9yb2NjYW4lMjBzcGljZXN8ZW58MHx8fHwxNzYzMTYxNTg4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "moroccan spices"
+    },
+    {
+      "id": "activity-rif-hike",
+      "description": "A view of the Rif mountains with green hills and a clear sky.",
+      "imageUrl": "https://images.unsplash.com/photo-1547203928-d8c7cc83e56f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxtb3VudGFpbiUyMGhpa2luZ3xlbnwwfHx8fDE3NjMxNjE1ODh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mountain hiking"
+    },
+    {
+      "id": "activity-surfing",
+      "description": "A surfer riding a wave in the Atlantic ocean near Taghazout.",
+      "imageUrl": "https://images.unsplash.com/photo-1502576261242-6ba6b9aea931?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxzdXJmaW5nJTIwd2F2ZXxlbnwwfHx8fDE3NjMxNjE1ODh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "surfing wave"
+    },
+    {
+      "id": "activity-jardin-majorelle",
+      "description": "The vibrant blue walls and exotic plants of Jardin Majorelle.",
+      "imageUrl": "https://images.unsplash.com/photo-1585213303783-2044a119f9e4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxib3RhbmljYWwlMjBnYXJkZW58ZW58MHx8fHwxNzYzMTYxNTg4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "botanical garden"
+    },
+    {
+      "id": "activity-ouzoud-falls",
+      "description": "A stunning view of the multi-level Ouzoud waterfalls cascading down.",
+      "imageUrl": "https://images.unsplash.com/photo-1620436772501-46fcd04b74f6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHx3YXRlcmZhbGwlMjBuYXR1cmV8ZW58MHx8fHwxNzYzMTYxNTg4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "waterfall nature"
+    }
+  ]
 }
