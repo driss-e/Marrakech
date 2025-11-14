@@ -1,3 +1,4 @@
+
 export type Destination = {
   name: string;
   slug: string;
@@ -165,7 +166,7 @@ export const activities: Activity[] = [
   },
   {
     id: 4,
-    name 'Moroccan Cooking Class in a Riad',
+    name: 'Moroccan Cooking Class in a Riad',
     description: 'Learn the secrets of Moroccan cuisine, from tagine to couscous, in an authentic riad kitchen.',
     price: 75,
     rating: 4.9,
